@@ -68,6 +68,10 @@ npx skills add jeroen-g/skills@entity-diff
 
 : turn a JIRA ticket into a feature ticket.
 
+**write-tech-advice**
+
+: turn technical judgement into a short document for a non-technical reader.
+
 **writing-for-agents**
 
 : writing docs agents consume (skills, `AGENTS.md`, `CLAUDE.md`).
